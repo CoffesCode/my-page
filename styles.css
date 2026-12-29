@@ -40,3 +40,35 @@ footer {
     color: #6b7280;
     font-size: 14px;
 }
+
+.goals {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.goals li {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+
